@@ -4,6 +4,13 @@ Der Daten-Dump besteht aus Dateien, die jeweils 100 Dokumentdatensätze im MARCX
 * in Dateien mit den für annif vorgesehenen Erschließungsdaten geschrieben
 werden. 
 
+Bei besonders großen Datenmengen ist zu beachten, dass die normalen Kopier-, Verschiebe- oder Löschbefehle nicht mehr funktionieren. Dafür lohnen sich eigene kleine Routinen
+
+**Beispiel**
+`for f in *.xml ; do`
+    `rm $f`
+`done `
+
 # Aufsplitten des Dumps in eine xml-Datei pro Dokument
 Zuerst werden die Dateien so aufgespalten, dass jede Datei einen Dokumentdatensatz im MARCXML-Format enthält. Um uns in unseren Daten besser zurecht zu finden nennen wir die Dateien in _<kollektion><identifier>.xml_, in diesem Beispiel _tibkat01232343542.xml_ um.
 
@@ -22,3 +29,5 @@ split_dump.sh
 * Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
 * Pfadanpassung bzw. Parameterübergabe.
 * Fortschrittsanzeige
+
+# 
