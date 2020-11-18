@@ -11,7 +11,8 @@ Zuerst werden die Dateien so aufgespalten, dass jede Datei einen Dokumentdatensa
 split_dump.sh
 
 ### Aufruf
-
+* ggf. `chmod +x split_dump.sh`
+* `./split_dump.sh`
 
 ## Technische Voraussetzungen
 * GNU/Linux: Konsole
