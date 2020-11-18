@@ -8,7 +8,9 @@ Bei besonders großen Datenmengen ist zu beachten, dass die normalen Kopier-, Ve
 
 **Beispiel**
 `for f in *.xml ; do`
+
     `rm $f`
+
 `done `
 
 # Aufsplitten des Dumps in eine xml-Datei pro Dokument
