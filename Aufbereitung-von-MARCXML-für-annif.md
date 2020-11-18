@@ -31,4 +31,22 @@ split_dump.sh
 * Pfadanpassung bzw. Parameterübergabe.
 * Fortschrittsanzeige
 
-# 
+# Transformieren in eine txt-Datei ohne xml-Syntax
+Die einzelnen XML-Dateien werden in TXT-Dateien umgewandelt. Dieser Teil des Korpus ist dann fertig für annif. Es fehlen allerdings noch die entsprechenden Erschließungsdaten, die annif lernen bzw. zuordnen soll.
+Das Entfernen der XML-Syntax wird vornehmlich der Lesbarkeit (für den Menschen) vorgenommen. In einem Vortest haben wir keine großen Unterschiede zwischen den Metadaten mit und ohne XML-Syntax festgestellt.
+
+## Skript
+createTXTfromMARCXML.sh.sh
+
+### Aufruf
+* ggf. `chmod +x createTXTfromMARCXML.sh.sh`
+* `./createTXTfromMARCXML.sh.sh`
+
+## Technische Voraussetzungen
+* GNU/Linux: Konsole
+
+## To Do
+* Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
+* Pfadanpassung bzw. Parameterübergabe.
+* Fortschrittsanzeige.
+* Bessere Aufbereitung der Daten, indem für annif irrelevante Formalerschließungselemente entfernt werden (z. B. Seitenzahl).
