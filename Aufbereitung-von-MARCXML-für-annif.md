@@ -2,7 +2,9 @@ Der Daten-Dump besteht aus Dateien, die jeweils 100 Dokumentdatensätze im MARCX
 * aufgespalten,
 * in Textdateien mit den Metadaten und
 * in Dateien mit den für annif vorgesehenen Erschließungsdaten geschrieben
-werden. 
+werden.
+
+Es ist empfehlenswert, die xml-, txt- und tsv-Dateien in verschiedenen Ordnern abzulegen.
 
 Bei besonders großen Datenmengen ist zu beachten, dass die normalen Kopier-, Verschiebe- oder Löschbefehle nicht mehr funktionieren. Dafür lohnen sich eigene kleine Routinen
 
@@ -33,7 +35,7 @@ split_dump.sh
 
 # Transformieren in eine txt-Datei ohne xml-Syntax
 Die einzelnen XML-Dateien werden in TXT-Dateien umgewandelt. Dieser Teil des Korpus ist dann fertig für annif. Es fehlen allerdings noch die entsprechenden Erschließungsdaten, die annif lernen bzw. zuordnen soll.
-Das Entfernen der XML-Syntax wird vornehmlich der Lesbarkeit (für den Menschen) vorgenommen. In einem Vortest haben wir keine großen Unterschiede zwischen den Metadaten mit und ohne XML-Syntax festgestellt.
+Das Entfernen der XML-Syntax wird vornehmlich der Lesbarkeit (für den Menschen) wegen vorgenommen. In einem Vortest haben wir keine großen Unterschiede zwischen den Metadaten mit und ohne XML-Syntax festgestellt.
 
 ## Skript
 createTXTfromMARCXML.sh.sh
@@ -50,3 +52,25 @@ createTXTfromMARCXML.sh.sh
 * Pfadanpassung bzw. Parameterübergabe.
 * Fortschrittsanzeige.
 * Bessere Aufbereitung der Daten, indem für annif irrelevante Formalerschließungselemente entfernt werden (z. B. Seitenzahl).
+
+# Erstellen der TSV-Dateien mit den Erschließungsdaten
+Die Erschließungsdaten werden aus den XML-Dateien extrahiert.
+
+## Basisklassifikation
+MARCXML enthält zwar den Code der Basisklassifikation, aber nicht den Klassennamen. Deswegen ...
+
+## Skript
+createTSVfromBKinMARCXML.sh
+
+### Aufruf
+* ggf. `chmod +x createTSVfromBKinMARCXML.sh`
+* `./createTSVfromBKinMARCXML.sh`
+
+## Technische Voraussetzungen
+* GNU/Linux: Konsole
+* [XMLStarlet](https://en.wikipedia.org/wiki/XMLStarlet)
+
+## To Do
+* Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
+* Pfadanpassung bzw. Parameterübergabe.
+* Fortschrittsanzeige
