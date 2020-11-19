@@ -38,6 +38,9 @@
  
 `#### ab hier pasten`
 
+5. Mit Protege laden
+6. URIs und Label raussparqln
+
 
 
 Autorin: Susanne Arndt
