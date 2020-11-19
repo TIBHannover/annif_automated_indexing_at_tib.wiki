@@ -29,9 +29,9 @@ split_dump.sh
 * [XMLStarlet](https://en.wikipedia.org/wiki/XMLStarlet)
 
 ## To Do
-* Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
-* Pfadanpassung bzw. Parameterübergabe.
-* Fortschrittsanzeige
+- [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
+- [ ] Pfadanpassung bzw. Parameterübergabe.
+- [ ] Fortschrittsanzeige
 
 # Transformieren in eine txt-Datei ohne xml-Syntax
 Die einzelnen XML-Dateien werden in TXT-Dateien umgewandelt. Dieser Teil des Korpus ist dann fertig für annif. Es fehlen allerdings noch die entsprechenden Erschließungsdaten, die annif lernen bzw. zuordnen soll.
@@ -48,10 +48,10 @@ createTXTfromMARCXML.sh.sh
 * GNU/Linux: Konsole
 
 ## To Do
-* Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
-* Pfadanpassung bzw. Parameterübergabe.
-* Fortschrittsanzeige.
-* Bessere Aufbereitung der Daten, indem für annif irrelevante Formalerschließungselemente entfernt werden (z. B. Seitenzahl).
+- [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
+- [ ] Pfadanpassung bzw. Parameterübergabe.
+- [ ] Fortschrittsanzeige.
+- [ ] Bessere Aufbereitung der Daten, indem für annif irrelevante Formalerschließungselemente entfernt werden (z. B. Seitenzahl).
 
 # Erstellen der TSV-Dateien mit den Erschließungsdaten
 Die Erschließungsdaten werden aus den XML-Dateien extrahiert.
@@ -71,6 +71,6 @@ createTSVfromBKinMARCXML.sh
 * [XMLStarlet](https://en.wikipedia.org/wiki/XMLStarlet)
 
 ## To Do
-* Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
-* Pfadanpassung bzw. Parameterübergabe.
-* Fortschrittsanzeige
+- [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
+- [ ] Pfadanpassung bzw. Parameterübergabe.
+- [ ] Fortschrittsanzeige
