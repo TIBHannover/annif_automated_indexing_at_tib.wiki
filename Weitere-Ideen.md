@@ -7,6 +7,7 @@
 
 # Klassifikationen / Vokabulare
 * Lokalklassifikationen testen
+* Wikipedia als Vokabular: Auf welchen Artikeln sind TIB-Bestände angegeben? Dieses Dokument gilt als Wiki-verschlagwortet. 
 
 # annif-Aspekte
 * weitere Lernverfahren
