@@ -8,10 +8,15 @@ MARCXML
 
 ## Lernverfahren
 [TIBKAT_BK_de_OP]
+
 name=[TIBKAT_BK_de_OP
+
 language=de
+
 backend=omikuji
+
 analyzer=snowball(german)
+
 vocab=bk
 
 ## annif-Evaluation
