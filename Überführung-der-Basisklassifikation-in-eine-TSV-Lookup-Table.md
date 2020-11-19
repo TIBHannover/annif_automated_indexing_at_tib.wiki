@@ -18,21 +18,19 @@
 3. In OpenRefine den Reiter Rückgängig/Wiederholen öffnen, Button 'anwenden' aufrufen und die Schritte der Datei _bk.grel_ dort reinpasten und abarbeiten lassen (Warnung) Memory für OpenRefine vorher höhersetzen (Warnung). 
 4. Tripel exportieren, z.B. als CSV, und in eine .ttl-Datei, die bereits folgenden Inhalt enthält, pasten. (Warnung) Tripel werden ggf. als Text in Anführungszeichen gesetzt, das müsste noch wegkorrigiert werden → Protege hilft beim Parsen auf die Sprünge
 
-`
-@prefix : <http://uri.gbv.de/terminology/bk/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix xml: <http://www.w3.org/XML/1998/namespace> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <http://uri.gbv.de/terminology/bk/> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+`@prefix : <http://uri.gbv.de/terminology/bk/> .`
+`@prefix owl: <http://www.w3.org/2002/07/owl#> .`
+`@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .`
+`@prefix xml: <http://www.w3.org/XML/1998/namespace> .`
+`@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .`
+`@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .`
+`@base <http://uri.gbv.de/terminology/bk/> .`
+`@prefix skos: <http://www.w3.org/2004/02/skos/core#> .`
  
-<http://uri.gbv.de/terminology/bk/> rdf:type owl:Ontology ; owl:imports skos: .
+`<http://uri.gbv.de/terminology/bk/> rdf:type owl:Ontology ; owl:imports skos: .`
  
-#### ab hier pasten
+`#### ab hier pasten`
 
-`
 
 
 Autorin: Susanne Arndt
