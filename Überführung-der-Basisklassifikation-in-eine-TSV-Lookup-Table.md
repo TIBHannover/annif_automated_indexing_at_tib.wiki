@@ -37,6 +37,18 @@
 5. Mit Protege laden
 6. URIs und Label raussparqln
 
+```
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+ 
+select ?s (STR(?lab) AS ?label)
+where {
+?s a skos:Concept .
+?s skos:inScheme <http://uri.gbv.de/terminology/bk/> .
+?s skos:prefLabel ?lab .
+}
+order by ?s
 
+```
+7. Bei Bedarf Ergebnisse copypasten und als tsv speichern.
 
 Autorin: Susanne Arndt
