@@ -1,0 +1,1 @@
+annif kann automatisch gegen einen optimal kuratierten Goldstandard evaluiert werden. Er repräsentiert hochwertige Erschließung.
