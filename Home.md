@@ -9,3 +9,4 @@ Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatische
    * [Aufbereitung von MARCXML für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-MARCXML-f%C3%BCr-annif)
    * [Aufbereitung von TIB-FTX für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-TIB-FTX-f%C3%BCr-annif)
 5. [Anlegen eines Goldstandards](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/5.-Anlegen-eines-Goldstandards)
+[6. Anlegen eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/6.-Aufsetzen-eines-annif-Projektes)
