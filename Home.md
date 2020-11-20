@@ -7,3 +7,4 @@ Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatische
 3. [Übersetzen der Vokabulardaten in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/3.-Vorbereiten-der-Klassifikation-oder-des-Vokabulars-f%C3%BCr-annif)
 4. [Übersetzen des Dumps in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/3.-%C3%9Cbersetzen-des-Dumps-in-die-annif-Syntax)
    * [Aufbereitung von MARCXML für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-MARCXML-f%C3%BCr-annif)
+   * [Aufbereitung von TIB-FTX für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-TIB-FTX-f%C3%BCr-annif)
