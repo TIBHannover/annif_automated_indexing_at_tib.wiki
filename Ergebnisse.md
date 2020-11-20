@@ -1,7 +1,7 @@
 # Versuch 1
 
 ## Kollektion
-TIBKAT mit Basisklassifikation und Dokumentsprache deutsch
+TIBKAT-Metadaten mit Basisklassifikation und Dokumentsprache deutsch
 
 ## Format 
 MARCXML
