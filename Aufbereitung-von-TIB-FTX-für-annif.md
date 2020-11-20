@@ -1,0 +1,1 @@
+FTX ist das TIB-eigene XML-Format, in welches sämtliche Daten für den TIB-Index konvertiert werden. Das Format hat gegenüber allen anderen Formaten den Vorteil, dass es am umfangreichsten ist: Die Erschließungsdaten sind mit ID und Benennung angegeben; Abstracts sind in den XML-Daten enthalten.
