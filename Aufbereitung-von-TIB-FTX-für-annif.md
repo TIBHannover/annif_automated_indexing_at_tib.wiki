@@ -46,10 +46,10 @@ createTXTfromFTX.sh
 * ggf. `chmod +x createTXTfromFTX.sh`
 * `./createTXTfromFTX.sh`
 
-## Technische Voraussetzungen
+### Technische Voraussetzungen
 * GNU/Linux: Konsole
 
-## To Do
+### To Do
 - [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
 - [ ] Pfadanpassung bzw. Parameterübergabe.
 - [ ] Fortschrittsanzeige.
@@ -59,20 +59,20 @@ createTXTfromFTX.sh
 Die Erschließungsdaten werden aus den XML-Dateien extrahiert.
 
 ## Basisklassifikation
-MARCXML enthält zwar den Code der Basisklassifikation, aber nicht den Klassennamen. Deswegen ...
 
-## Skript
+
+### Skript
 createTSVfromBKinFTX.sh
 
-### Aufruf
+#### Aufruf
 * ggf. `chmod +x createTSVfromBKinFTX.sh`
 * `./createTSVfromBKinFTX.sh`
 
-## Technische Voraussetzungen
+#### Technische Voraussetzungen
 * GNU/Linux: Konsole
 * [XMLStarlet](https://en.wikipedia.org/wiki/XMLStarlet)
 
-## To Do
+#### To Do
 - [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
 - [ ] Pfadanpassung bzw. Parameterübergabe.
 - [ ] Fortschrittsanzeige
