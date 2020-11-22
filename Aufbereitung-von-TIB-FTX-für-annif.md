@@ -24,7 +24,7 @@ split_dump_FTX.sh
 
 ### Aufruf
 * ggf. `chmod +x split_dump_FTX.sh`
-* `./split_dump_MARCXML.sh`
+* `./split_dump_FTX.sh`
 
 ## Technische Voraussetzungen
 * GNU/Linux: Konsole
