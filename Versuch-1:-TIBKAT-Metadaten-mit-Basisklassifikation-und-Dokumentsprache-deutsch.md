@@ -18,8 +18,8 @@ analyzer=snowball(german)
 
 vocab=bk
 
-#Skript
-TIBKAT_BK_de.sh
+# Skript
+`TIBKAT_BK_de.sh`
 
 # annif-Evaluation
 |||
