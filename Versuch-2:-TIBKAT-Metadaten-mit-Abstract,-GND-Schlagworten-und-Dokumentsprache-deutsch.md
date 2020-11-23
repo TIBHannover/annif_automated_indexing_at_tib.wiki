@@ -18,6 +18,9 @@ analyzer=snowball(german)
 
 vocab=GND_vocab-pref-var
 
+# Skript
+`TIBKAT_abstracts_GND_de.sh`
+
 # annif-Evaluation
 
 |||
