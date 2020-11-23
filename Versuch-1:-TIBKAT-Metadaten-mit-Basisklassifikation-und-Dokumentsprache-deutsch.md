@@ -1,5 +1,6 @@
 # Kollektion
-TIBKAT-Metadaten mit Basisklassifikation und Dokumentsprache deutsch
+* TIBKAT-Metadaten mit Basisklassifikation und Dokumentsprache deutsch
+* 936.599 Metadatensätze 
 
 # Format 
 MARCXML
