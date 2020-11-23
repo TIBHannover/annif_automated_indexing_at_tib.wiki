@@ -16,7 +16,7 @@ backend=omikuji
 
 analyzer=snowball(german)
 
-vocab=bk
+vocab=GND_vocab-pref-var
 
 # annif-Evaluation
 
