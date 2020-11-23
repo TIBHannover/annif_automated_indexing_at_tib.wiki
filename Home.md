@@ -12,4 +12,4 @@ Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatische
 6. [Anlegen eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/6.-Aufsetzen-eines-annif-Projektes)
 7. [Ergebnisse](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/7.-Ergebnisse)
    * [Versuch 1: TIBKAT Metadaten mit Basisklassifikation und Dokumentsprache deutsch](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-1:-TIBKAT-Metadaten-mit-Basisklassifikation-und-Dokumentsprache-deutsch)
-   * [Versuch 2: TIBKAT Metadaten mit Abstract, GND Schlagworten und Dokumentsprache deutsch](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-2:-TIBKAT-Metadaten-mit-Abstract,-GND-Schlagworten-und-Dokumentsprache-deutsch)
+   * [Versuch 2: TIBKAT Metadaten mit Abstract, GND Schlagwörtern und Dokumentsprache deutsch](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-2:-TIBKAT-Metadaten-mit-Abstract,-GND-Schlagworten-und-Dokumentsprache-deutsch)
