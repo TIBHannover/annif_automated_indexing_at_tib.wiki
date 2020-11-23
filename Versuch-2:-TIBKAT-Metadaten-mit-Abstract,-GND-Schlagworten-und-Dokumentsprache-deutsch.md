@@ -5,9 +5,9 @@ TIBKAT-Metadaten mit Abstract, GND-Schlagworten und Dokumentsprache deutsch
 FTX
 
 # Lernverfahren
-[TIBKAT_GND_de_OP]
+[TIBKAT_abstract_GND_de_OP]
 
-name=[TIBKAT_GND_de_OP
+name=[TIBKAT_abstract_GND_de_OP]
 
 language=de
 
@@ -18,3 +18,5 @@ analyzer=snowball(german)
 vocab=bk
 
 # annif-Evaluation
+
+
