@@ -1,5 +1,6 @@
 # Kollektion
-TIBKAT-Metadaten mit Abstract, GND-Schlagworten und Dokumentsprache deutsch
+* TIBKAT-Metadaten mit Abstract, GND-Schlagworten und Dokumentsprache deutsch
+* 85.431 Metadatensätze
 
 # Format 
 FTX
