@@ -62,6 +62,24 @@ Die Erschließungsdaten werden aus den XML-Dateien extrahiert.
 
 
 ### Skript
+createTSVfromBKinFTX.sh
+
+#### Aufruf
+* ggf. `chmod +x createTSVfromBKinFTX.sh`
+* `./createTSVfromBKinFTX.sh`
+
+#### Technische Voraussetzungen
+* GNU/Linux: Konsole
+* [XMLStarlet](https://en.wikipedia.org/wiki/XMLStarlet)
+
+#### To Do
+- [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
+- [ ] Pfadanpassung bzw. Parameterübergabe.
+- [ ] Fortschrittsanzeige
+
+## Gemeinsame Normdatei
+
+### Skript
 createTSVfromGNDinFTX.sh
 
 #### Aufruf
@@ -76,3 +94,4 @@ createTSVfromGNDinFTX.sh
 - [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
 - [ ] Pfadanpassung bzw. Parameterübergabe.
 - [ ] Fortschrittsanzeige
+
