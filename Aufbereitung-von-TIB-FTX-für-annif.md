@@ -62,11 +62,11 @@ Die Erschließungsdaten werden aus den XML-Dateien extrahiert.
 
 
 ### Skript
-createTSVfromBKinFTX.sh
+createTSVfromGNDinFTX.sh
 
 #### Aufruf
-* ggf. `chmod +x createTSVfromBKinFTX.sh`
-* `./createTSVfromBKinFTX.sh`
+* ggf. `chmod +x createTSVfromGNDinFTX.sh`
+* `./createTSVfromGNDinFTX.sh`
 
 #### Technische Voraussetzungen
 * GNU/Linux: Konsole
