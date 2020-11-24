@@ -6,7 +6,9 @@
 FTX
 
 # Lernverfahren
-```[TIBKAT_abstracts_GND_en_OP]
+entsprechender Teil in `projects.cfg`
+
+[TIBKAT_abstracts_GND_en_OP]
 
 name=[TIBKAT_abstracts_GND_en_OP]
 
@@ -16,7 +18,7 @@ backend=omikuji
 
 analyzer=snowball(english)
 
-vocab=GND_vocab-pref-var```
+vocab=GND_vocab-pref-var
 
 
 # Skript
