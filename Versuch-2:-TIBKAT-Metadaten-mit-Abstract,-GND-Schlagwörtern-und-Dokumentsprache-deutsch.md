@@ -6,6 +6,8 @@
 FTX
 
 # Lernverfahren
+entsprechender Teil in `projects.cfg`:
+
 [TIBKAT_abstract_GND_de_OP]
 
 name=[TIBKAT_abstract_GND_de_OP]
