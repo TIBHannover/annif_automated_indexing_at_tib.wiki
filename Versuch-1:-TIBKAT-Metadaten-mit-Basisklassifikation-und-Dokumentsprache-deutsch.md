@@ -50,3 +50,5 @@ vocab=bk
 |False positives: |               2086|
 |False negatives:  |              0|
 |Documents evaluated: |           252|
+
+Evaluation nach Klassen siehe `subject_results/TIBKAT_BK_de_OP.txt`
