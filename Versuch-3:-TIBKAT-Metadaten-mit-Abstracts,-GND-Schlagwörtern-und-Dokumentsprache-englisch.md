@@ -18,6 +18,7 @@ analyzer=snowball(english)
 
 vocab=GND_vocab-pref-var```
 
+
 # Skript
 `TIBKAT_abstracts_GND_en.sh`
 
