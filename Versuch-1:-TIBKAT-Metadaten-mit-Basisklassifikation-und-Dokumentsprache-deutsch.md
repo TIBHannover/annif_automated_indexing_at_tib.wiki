@@ -6,6 +6,8 @@
 MARCXML
 
 # Lernverfahren
+entsprechender Teil in `projects.cfg`:
+
 [TIBKAT_BK_de_OP]
 
 name=[TIBKAT_BK_de_OP
