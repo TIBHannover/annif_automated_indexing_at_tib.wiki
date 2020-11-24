@@ -53,4 +53,4 @@ vocab=GND_vocab-pref-var
 |False negatives:    |            0|
 |Documents evaluated: |           116|
 
-Evaluation nach Schlagwörtern siehe subject_results/TIBKAT_abstracts_GND_en_OmikujiOP.txt
+Evaluation nach Schlagwörtern siehe `subject_results/TIBKAT_abstracts_GND_en_OmikujiOP.txt`
