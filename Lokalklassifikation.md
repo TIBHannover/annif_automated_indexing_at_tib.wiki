@@ -1,4 +1,4 @@
-Lokalklassifikationen liegen in der Regel nicht in einer SKOS-Formalisierung vor. Da annif dies allerdings vorsieht, beschreiben wir hier zwei Lösungsansätze, eine Lokalklassifikation (oder sonstige unstrukturierte Klassifikationen) für annif aufzubereiten.
+Lokalklassifikationen oder -systematiken liegen in der Regel nicht in einer SKOS-Formalisierung vor. Da annif dies allerdings vorsieht, beschreiben wir hier zwei Lösungsansätze, eine Lokalklassifikation (oder sonstige unstrukturierte Klassifikationen) für annif aufzubereiten.
 
 # Ansatz 1: Erstellung von Fake URIs
 Die Beispiellokalklassifikation für Mathematik an der TIB liegt als EXCEL-Datei vor. Mit OpenRefine bereiten wir die Tabelle gemäß folgender Angaben auf und speichern sie als TSV-Datei für annif. 
