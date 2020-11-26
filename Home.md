@@ -10,7 +10,7 @@ Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatische
    * [Aufbereitung von TIB-FTX für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-TIB-FTX-f%C3%BCr-annif)
 5. [Anlegen eines Goldstandards](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/5.-Anlegen-eines-Goldstandards)
 6. [Anlegen eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/6.-Aufsetzen-eines-annif-Projektes)
-7. Ergebnisse
+7. [Ergebnisse](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/7.-Ergebnisse)
    * [Versuch 1: TIBKAT-Metadaten mit Basisklassifikation und Dokumentsprache deutsch, Omikuji](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-1:-TIBKAT-Metadaten-mit-Basisklassifikation-und-Dokumentsprache-deutsch)
    * [Versuch 2: TIBKAT-Metadaten mit Abstracts, GND-Schlagwörtern und Dokumentsprache deutsch, Omikuji](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-2:-TIBKAT-Metadaten-mit-Abstract,-GND-Schlagworten-und-Dokumentsprache-deutsch)
    * [Versuch 3: TIBKAT-Metadaten mit Abstracts, GND-Schlagwörtern und Dokumentsprache englisch, Omikuji](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-3:-TIBKAT-Metadaten-mit-Abstracts,-GND-Schlagw%C3%B6rtern-und-Dokumentsprache-englisch)
