@@ -10,15 +10,16 @@ FTX
 # Lernverfahren
 Maui, entsprechender Teil in `projects.cfg`
 
-```[FIDmove_BK_de_maui]
+```
+[FIDmove_BK_de_maui]
 name=FIDmove_BK_de_maui
 language=de
 backend=maui
 endpoint=http://mauiserver:8080/mauiserver/
 tagger=FIDmove_BK_de_maui
 vocab=bk
-limit=1000```
-
+limit=1000
+```
 
 # Skript
 `FIDmove_BK_de_maui.sh`
