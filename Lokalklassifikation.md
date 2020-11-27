@@ -11,6 +11,7 @@ Diese Quick-and-Dirty-Methode hat zwei Nachteile:
 
 # Ansatz 2: Skosifizieren der Klassifikation
 Wieder gehen wir von der Beispiellokalklassifikation für Mathematik an der TIB aus, die als EXCEL-Datei vorliegt.
+Um die Lokalklassifikation als SKOS zu modellieren, müssen wir hier jetzt eigentlich nur noch ein paar Schritte auf das draufsetzen, was wir eben schon erarbeitet haben.
 
 
 Mitautorin: Susanne Arndt
