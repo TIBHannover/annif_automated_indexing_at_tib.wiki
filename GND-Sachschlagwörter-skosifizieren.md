@@ -12,4 +12,8 @@ Hier werden wir beschreiben, wie man GND-Sachschlagwörter skosifizieren kann.
    Durch den Query wird:
    * das Sachschlagwort als skos:Concept klassifiziert
    * die Vorzugsbenennung übernommen und mit der Property skos:prefLabel dem korrekten Sachschlagwort zugeordnet
-   * die assoziierten Relationen übernommen
+   * die assoziierten Begriffe übernommen und mit der Property skos:related dem korrekten Schlagwort zugeordnet
+   * die übergeordneten Begriffe übernommen und mit der Property skos:broader dem korrekten Schlagwort zugeordnet
+5. Pfadangabe für die zu erstellende Datei an der im Jupyter-Notebook angegebenen Stelle ergänzen
+6. Zelle ausführen
+7. Erstellte Turtle-Datei öffnen und ggf. das durch rdflib erstellte Prefix für <http://www.w3.org/2004/02/skos/core#> durch skos: im gesamten Dokument ersetzen.
