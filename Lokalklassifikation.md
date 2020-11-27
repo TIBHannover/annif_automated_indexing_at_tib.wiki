@@ -70,7 +70,7 @@ Das Ergebnis in OpenRefine exportieren wir als tsv-Datei und müssen diese dann 
 * Unter den Präfix-Definitionen ggf. noch folgendes ergänzen:
    ```
    @base <http://uricorn.fly/tib_lok_sy> .
-   @prefix math: <http://uricorn.fly/tib_lok_sy#>
+   @prefix math: <http://uricorn.fly/tib_lok_sy#> .
    
    math: a owl:Ontology ; owl:imports skos: . 
    ```
