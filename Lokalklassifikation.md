@@ -1,7 +1,7 @@
 Lokalklassifikationen oder -systematiken liegen in der Regel nicht in einer SKOS-Formalisierung vor. Da annif dies allerdings vorsieht, beschreiben wir hier zwei Lösungsansätze, eine Lokalklassifikation (oder sonstige unstrukturierte Klassifikationen) für annif aufzubereiten.
 
 # Ansatz 1: Erstellung von Fake URIs
-Die Beispiellokalklassifikation für Mathematik an der TIB liegt als EXCEL-Datei `Mathe-Lokalsystematik__Stand 201910.xlsx` vor. Mit OpenRefine bereiten wir die Tabelle gemäß folgender Angaben auf und speichern sie als TSV-Datei für annif. 
+Die Beispiellokalklassifikation für Mathematik an der TIB liegt als EXCEL-Datei `Mathe-Lokalsystematik__Stand 201910.xlsx` vor. Mit OpenRefine bereiten wir die Tabelle gemäß `TIBLokSysMath.grel` auf und speichern sie als TSV-Datei `TIBLokSysMath.tsv` für annif. 
 
 Diese Quick-and-Dirty-Methode hat zwei Nachteile:
 * Weitere semantische Informationen, wie z. B. Verweise gehen verloren.
