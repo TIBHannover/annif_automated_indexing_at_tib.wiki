@@ -1,7 +1,7 @@
 Hier werden wir beschreiben, wie man GND-Sachschlagwörter skosifizieren kann.
 
 1. Herunterladen des aktuellen Linked-Data-Dumps der GND-Sachschlagwörter von https://data.dnb.de/opendata/ (stabiler Link direkt zum Download einer Turtle-Serialisierung: https://data.dnb.de/opendata/authorities-sachbegriff_lds.ttl.gz)
-2. [Jupyter-Notebook](https://raw.githubusercontent.com/runnwerth/annif_automated_indexing_at_tib/main/vocab/GND/GND%20skosifizieren.ipynb) mit Anaconda Navigator öffnen
+2. [Jupyter-Notebook](https://raw.githubusercontent.com/runnwerth/annif_automated_indexing_at_tib/main/vocab/GND/GND%20skosifizieren.ipynb) mit Anaconda Navigator oder Visual Studio Code öffnen.
 3. Pfadangabe zum Turtle-Dump der GND-Sachschlagwörter an der angegebenen Stelle im Jupyter-Notebook ergänzen
 4. Query ggf. anpassen --> Der Query ist aktuell so gestaltet, dass folgende Informationen übernommen werden: 
    * Identifier des Sachschlagwortes 
