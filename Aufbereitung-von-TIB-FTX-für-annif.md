@@ -95,3 +95,20 @@ createTSVfromGNDinFTX.sh
 - [ ] Pfadanpassung bzw. Parameterübergabe.
 - [ ] Fortschrittsanzeige
 
+## Lokalsystematik der TIB für Mathematik
+
+### Skript
+createTSVfromLokSysMath.sh
+
+#### Aufruf
+* ggf. `chmod +x createTSVfromLokSysMath.sh`
+* `./createTSVfromLokSysMath.sh`
+
+#### Technische Voraussetzungen
+* GNU/Linux: Konsole
+* [XMLStarlet](https://en.wikipedia.org/wiki/XMLStarlet)
+
+#### To Do
+- [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
+- [ ] Pfadanpassung bzw. Parameterübergabe.
+- [ ] Fortschrittsanzeige
