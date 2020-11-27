@@ -74,6 +74,8 @@ Das Ergebnis in OpenRefine exportieren wir als tsv-Datei und müssen diese dann 
    
    math: a owl:Ontology ; owl:imports skos: . 
    ```
+Am Ende abspeichern und mit Baguette servieren.
+Die Datei sollte wie unser Beispiel `TIBLokSysMathForSKOS.ttl` aussehen.
 
 
 Mitautorin: Susanne Arndt
