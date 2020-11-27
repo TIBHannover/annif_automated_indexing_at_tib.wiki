@@ -11,54 +11,8 @@ Diese Quick-and-Dirty-Methode hat zwei Nachteile:
 
 # Ansatz 2: Skosifizieren der Klassifikation
 Wieder gehen wir von der Beispiellokalklassifikation für Mathematik an der TIB aus, die als EXCEL-Datei vorliegt.
-Um die Lokalklassifikation als SKOS zu modellieren, müssen wir hier jetzt eigentlich nur noch ein paar Schritte auf das draufsetzen, was wir eben schon erarbeitet haben.
-Die oben genannte Datei `TIBLokSysMath.grel` enthält 12 Bearbeitungsschritte. Diese müssen wir um ein paar Arbeitsschritte erweitern. Hierzu haben wir die Datei `TIBLokSysMathForSKOS.grel` angelegt. Die neuen Arbeitsschritte sind:
-```
-[
-  {
-    "op": "core/column-addition",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "baseColumnName": "URI",
-    "expression": "grel:value+\" a skos:Concept .\"",
-    "onError": "store-error",
-    "newColumnName": "Uri a skos:Concept",
-    "columnInsertIndex": 1,
-    "description": "Create column Uri a skos:Concept at index 1 based on column URI using expression grel:value+\" a skos:Concept .\""
-  },
-  {
-    "op": "core/column-addition",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "baseColumnName": "URI",
-    "expression": "grel:value+\" skos:prefLabel \"+\"\\\"\"+cells['Beschreibung'].value+\"\\\"@de .\"",
-    "onError": "store-error",
-    "newColumnName": "URI skos:prefLabel ?label",
-    "columnInsertIndex": 1,
-    "description": "Create column URI skos:prefLabel ?label at index 1 based on column URI using expression grel:value+\" skos:prefLabel \"+\"\\\"\"+cells['Beschreibung'].value+\"\\\"@de .\""
-  },
-  {
-    "op": "core/column-removal",
-    "columnName": "URI",
-    "description": "Remove column URI"
-  },
-  {
-    "op": "core/column-removal",
-    "columnName": "Beschreibung",
-    "description": "Remove column Beschreibung"
-  },
-  {
-    "op": "core/column-move",
-    "columnName": "Uri a skos:Concept",
-    "index": 0,
-    "description": "Move column Uri a skos:Concept to position 0"
-  }
-]
-``` 
+Um die Lokalklassifikation als SKOS zu modellieren, gehen wir sehr ähnlich wie oben vor, schieben jedoch ein oder zwei Schritte dazwischen, entfernen einige Spalten erst etwas später und packen noch ein paar Arbeitsschritte obendrauf.
+Den neuen Ablauf aller Arbeitsschritte haben wir in der Datei `TIBLokSysMathForSKOS.grel` angelegt.
 Das Ergebnis in OpenRefine exportieren wir als tsv-Datei und müssen diese dann noch ein bisschen aufhübschen:
 * Löschen der ersten Zeile
 * Ersetzen einiger Zeichen (z.B. mit Notepad++ unter Verwendung des Suchmodus "erweitert")
@@ -74,8 +28,7 @@ Das Ergebnis in OpenRefine exportieren wir als tsv-Datei und müssen diese dann 
    
    math: a owl:Ontology ; owl:imports skos: . 
    ```
-Am Ende abspeichern und mit Baguette servieren.
-Die Datei sollte wie unser Beispiel `TIBLokSysMathForSKOS.ttl` aussehen.
+Am Ende abspeichern. Die Datei sollte wie unser Beispiel `TIBLokSysMathForSKOS.ttl` aussehen.
 
 
 Mitautorin: Susanne Arndt
