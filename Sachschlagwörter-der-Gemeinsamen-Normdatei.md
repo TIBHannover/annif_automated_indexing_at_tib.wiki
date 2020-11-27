@@ -1,0 +1,1 @@
+Hier verlinken wir Ressourcen zum Umgang mit der GND.
