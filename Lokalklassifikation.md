@@ -3,6 +3,10 @@ Lokalklassifikationen oder -systematiken liegen in der Regel nicht in einer SKOS
 # Ansatz 1: Erstellung von Fake URIs
 Die Beispiellokalklassifikation für Mathematik an der TIB liegt als EXCEL-Datei vor. Mit OpenRefine bereiten wir die Tabelle gemäß folgender Angaben auf und speichern sie als TSV-Datei für annif. 
 
+Diese Quick-and-Dirty-Methode hat zwei Nachteile:
+* Weitere semantische Informationen, wie z. B. Verweise gehen verloren.
+* Spätestens ab Maui funktionieren die Fake-URIs nicht, weil Maui die URIs "nachschlägt".
+
 # Ansatz 2: Skosifizieren der Klassifikation
 Wieder gehen wir von der Beispiellokalklassifikation für Mathematik an der TIB aus, die als EXCEL-Datei vorliegt.
 
