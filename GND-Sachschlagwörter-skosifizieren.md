@@ -1,0 +1,1 @@
+Hier werden wir beschreiben, wie man GND-Sachschlagwörter skosifizieren kann.
