@@ -18,6 +18,6 @@ getdump.sh
 # To Do
 - [ ] Den Link wieder als Übergabeparameter angeben, anstatt ihn in das Skript einzugeben.
 
-Vorherige Seite: [1. Definition des Daten-Dumps](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/1.-Definition-des-Daten-Dumps)
+Vorherige Seite: [2. Definition des Daten-Dumps](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Definition-des-Daten-Dumps)
 
-Nächste Seite: [3. Vorbereiten der Klassifikation oder des Vokabulars](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/3.-Vorbereiten-der-Klassifikation-oder-des-Vokabulars-f%C3%BCr-annif)
+Nächste Seite: [4. Übersetzen des Dumps in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cbersetzen-des-Dumps-in-die-annif-Syntax)
