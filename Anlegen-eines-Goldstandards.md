@@ -22,4 +22,4 @@ extract_goldstandard.sh
 
 Vorherige Seite: [4. Übersetzen der Daten in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cbersetzen-des-Dumps-in-die-annif-Syntax)
 
-Nächste Seite: [6. Anlegen / Konfigureren eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufsetzen-eines-annif-Projektes)
+Nächste Seite: [6. Extraktion einer zufälligen Testmenge](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Extraktion-einer-Testmenge)
