@@ -1,4 +1,4 @@
-annif kann automatisch gegen einen optimal kuratierten Goldstandard evaluiert werden. Er repräsentiert hochwertige Erschließung.
+annif kann automatisch gegen einen optimal kuratierten Goldstandard evaluiert werden. Er repräsentiert hochwertige Erschließung. Die Entwickler von annif und die ZBW schlagen einen Anteil von 10- 15% der Grundmenge vor. Bei unseren Datenmengen ist das nicht realistisch, deswegen haben wir in der Regel etwa einen Umfang von 100 Dokumenten für den Goldstandard zusammengestellt.
 
 Aus der Datenkollektion wird eine Teilmenge abgetrennt, welche die optimale Erschließung repräsentiert. Die jeweiligen Datensätze können aus den bereits konvertierten Daten herausgezogen werden.
 
