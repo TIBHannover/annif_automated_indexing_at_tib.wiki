@@ -15,6 +15,8 @@ Es ist empfehlenswert, sich die Kollektion zuerst im [TIB-Portal](https://www.ti
 
 (siehe Kollektion #1 in der [Übersicht der Kollektionen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cbersicht-%C3%BCber-die-bisher-definierten-Kollektionen))
 
+Die Entwickler von annif schlagen eine Aufteilung von 80/10/10 % für Trainings-, Goldstandard- und Testmenge vor.
+
 ## Übersetzen der Kollektion in einen OAI-Link
 Über den OAI-Server der TIB können Daten-Dumps definiert und heruntergeladen werden. Die Dokumentation dazu befindet sich hier. Es gibt keine befriedigende Übersicht, welche Komponenten sich die OAI-Syntax umformen lassen. In der Regel kann die Syntax aus dem Portallink übernommen werden.
 
