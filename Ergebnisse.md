@@ -5,6 +5,6 @@
 * [Versuch 5: FIDmove-Index (TIBKAT-Anteil), GND-Schlagwörter, deutsch, Maui](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-5:-FIDmove-Index-(TIBKAT-Anteil),-GND-Schlagw%C3%B6rter,-deutsch,-Maui)
 * [Versuch 6: TIBKAT, Lokalsystematik Mathematik, deutsch, Omikuji](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-6:-TIBKAT,-Lokalsystematik-Mathematik,-deutsch,-Omikuji)
 
-Vorherige Seite: [6. Aufsetzen eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/6.-Aufsetzen-eines-annif-Projektes)
+Vorherige Seite: [7. Aufsetzen eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufsetzen-eines-annif-Projektes)
 
-Nächste Seite: [8. Weitere Ideen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/8.-Weitere-Ideen)
+Nächste Seite: [9. Weitere Ideen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Weitere-Ideen)
