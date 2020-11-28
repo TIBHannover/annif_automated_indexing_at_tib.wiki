@@ -9,7 +9,7 @@ Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatische
    * [Aufbereitung von MARCXML für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-MARCXML-f%C3%BCr-annif)
    * [Aufbereitung von TIB-FTX für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-TIB-FTX-f%C3%BCr-annif)
 5. [Anlegen eines Goldstandards](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Anlegen-eines-Goldstandards)
-6. [Extrahieren einer zufälligen Testmenge]()
+6. [Extrahieren einer zufälligen Testmenge](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Extraktion-einer-Testmenge)
 7. [Anlegen eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufsetzen-eines-annif-Projektes)
 8. [Ergebnisse](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Ergebnisse)
    * [Versuch 1: TIBKAT-Metadaten mit Basisklassifikation und Dokumentsprache deutsch, Omikuji](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-1:-TIBKAT-Metadaten-mit-Basisklassifikation-und-Dokumentsprache-deutsch)
