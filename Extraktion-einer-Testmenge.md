@@ -2,4 +2,4 @@ Die Testmenge ist geeignet, die Ergebnisse von annif "händisch" zu testen. Die 
 
 Vorherige Seite: [5. Goldstandard anlegen]()
 
-Nächste Seite: [Aufsetzen / Konfigurieren eines annif-Projektes]()
+Nächste Seite: [7. Aufsetzen / Konfigurieren eines annif-Projektes]()
