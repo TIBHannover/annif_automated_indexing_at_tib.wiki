@@ -20,3 +20,5 @@
 
 # Methoden
 - [ ] Inter Indexer Consistency testen und mit der Evaluation von annif verrechnen
+
+Vorherige Seite: [8. Ergebnisse](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Ergebnisse)
