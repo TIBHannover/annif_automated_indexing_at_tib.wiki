@@ -5,6 +5,6 @@ Für annif müssen die Korpusdaten in ein vorgegebenes Format überführt werden
 
 [Aufbereitung von TIB-FTX für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-TIB-FTX-f%C3%BCr-annif)
 
-Vorherige Seite: [3. Übersetzen der Vokabulardaten in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/3.-Vorbereiten-der-Klassifikation-oder-des-Vokabulars-f%C3%BCr-annif)
+Vorherige Seite: [3. Daten-Dump herunterladen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Daten-Dump-herunterladen)
 
-Nächste Seite: [5. Goldstandard festlegen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/5.-Anlegen-eines-Goldstandards)
+Nächste Seite: [5. Goldstandard festlegen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Anlegen-eines-Goldstandards)
