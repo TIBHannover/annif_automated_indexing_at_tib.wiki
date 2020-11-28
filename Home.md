@@ -2,13 +2,13 @@ In diesem Repositorium probieren wir [annif](https://github.com/NatLibFi/Annif/w
 
 Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatischen Indexierung und diskutieren die Ergebnisse.
 
-1. [Daten-Dump festlegen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/1.-Definition-des-Daten-Dumps)
-2. [Daten Dump herunterladen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/2.-Daten-Dump-herunterladen)
-3. [Übersetzen der Vokabulardaten in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/3.-Vorbereiten-der-Klassifikation-oder-des-Vokabulars-f%C3%BCr-annif)
-4. [Übersetzen des Dumps in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/3.-%C3%9Cbersetzen-des-Dumps-in-die-annif-Syntax)
+1. [Übersetzen der Vokabulardaten in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Vorbereiten-der-Klassifikation-oder-des-Vokabulars-f%C3%BCr-annif)
+2. [Daten-Dump festlegen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Definition-des-Daten-Dumps)
+3. [Daten Dump herunterladen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Daten-Dump-herunterladen)
+4. [Übersetzen des Dumps in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cbersetzen-des-Dumps-in-die-annif-Syntax)
    * [Aufbereitung von MARCXML für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-MARCXML-f%C3%BCr-annif)
    * [Aufbereitung von TIB-FTX für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-TIB-FTX-f%C3%BCr-annif)
-5. [Anlegen eines Goldstandards](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/5.-Anlegen-eines-Goldstandards)
+5. [Anlegen eines Goldstandards](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Anlegen-eines-Goldstandards)
 6. [Extrahieren einer zufälligen Testmenge]()
 7. [Anlegen eines annif-Projektes](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/6.-Aufsetzen-eines-annif-Projektes)
 8. [Ergebnisse](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/7.-Ergebnisse)
