@@ -2,8 +2,15 @@
 * TIBKAT-Metadaten mit Basisklassifikation und Dokumentsprache deutsch
 * 936.599 Metadatensätze 
 
+# Systematik / Vokabular
+[Basisklassifikation](https://de.wikipedia.org/wiki/Basisklassifikation)
+
+[Vgl. hier die Aufbereitung der Basisklassifikation für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cberf%C3%BChrung-der-Basisklassifikation-in-eine-TSV-Lookup-Table)
+
 # Format 
 MARCXML
+
+[Vgl. hier die Aufbereitung von MARCXML für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Aufbereitung-von-MARCXML-f%C3%BCr-annif)
 
 # Lernverfahren
 entsprechender Teil in `projects.cfg`:
