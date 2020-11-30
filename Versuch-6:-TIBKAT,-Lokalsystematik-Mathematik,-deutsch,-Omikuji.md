@@ -41,4 +41,4 @@ entsprechender Teil in `projects.cfg`:
 |False negatives: |               2|
 |Documents evaluated:|            129|
 
-Evaluation nach Klassen siehe `subject_results/TIBKAT_LokSysMath_de_OP`
+Evaluation nach Klassen siehe `subject_results/TIBKAT_LokSysMath_de_OP.txt`
