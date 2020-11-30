@@ -33,7 +33,7 @@ Das Ergebnis in OpenRefine exportieren wir als tsv-Datei und müssen diese dann 
    
    math: a owl:Ontology ; owl:imports skos: . 
    ```
-Am Ende abspeichern. Die Datei sollte wie unser Beispiel `TIBLokSysMathForSKOS.ttl` aussehen.
+Am Ende abspeichern. Die Datei sollte wie unser Beispiel `TIBLokSysMathForSKOS.ttl` aussehen und sich problemlos durch z.B. Protege laden lassen. In einem Git-Repository ließe sich die Datei dann auch veröffentlichen und über einen owl:import bei der Erstellung anderer semantischer Daten nachnutzen. In unserem Fall findet sich die Lokalklassifikation unter folgendem Link: https://raw.githubusercontent.com/runnwerth/annif_automated_indexing_at_tib/main/vocab/TIBLokSysMath/TIBLokSysMathForSKOS.ttl
 
 
 Mitautorin: Susanne Arndt
