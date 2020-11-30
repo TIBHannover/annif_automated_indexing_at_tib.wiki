@@ -6,7 +6,9 @@
 FTX
 
 # Lernverfahren
-entsprechender Teil in `projects.cfg`:
+Omikuji (Parabel)
+
+entsprechende Konfiguration in `projects.cfg`:
 
 
 
