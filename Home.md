@@ -2,7 +2,7 @@ In diesem Repositorium probieren wir [annif](https://github.com/NatLibFi/Annif/w
 
 Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatischen Indexierung und diskutieren die Ergebnisse.
 
-1. [Übersetzen der Vokabulardaten in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Vorbereiten-der-Klassifikation-oder-des-Vokabulars-f%C3%BCr-annif)
+1. [Übersetzen der Vokabulardaten in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Vokabular-transformieren)
 2. [Daten-Dump festlegen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Definition-des-Daten-Dumps)
 3. [Daten Dump herunterladen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Daten-Dump-herunterladen)
 4. [Übersetzen des Dumps in die annif-Syntax](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cbersetzen-des-Dumps-in-die-annif-Syntax)
