@@ -15,7 +15,7 @@ Diese Quick-and-Dirty-Methode hat zwei Nachteile:
 Wieder gehen wir von der Beispiellokalklassifikation für Mathematik an der TIB aus, die als EXCEL-Datei vorliegt.
 Um die Lokalklassifikation als SKOS zu modellieren, gehen wir sehr ähnlich wie oben vor, schieben jedoch ein oder zwei Schritte dazwischen, entfernen einige Spalten erst etwas später und packen noch ein paar Arbeitsschritte obendrauf. Dadurch können wir dann auch hierarchische Beziehungen der einzelnen Klassen abbilden.
 Beim Import nach OpenRefine haben wir diesmal diese Importparameter verwendet:
-![image]()
+![image](https://raw.githubusercontent.com/runnwerth/annif_automated_indexing_at_tib/main/vocab/TIBLokSysMath/eingangsparameter-open-refine.png)
 
 Den neuen Ablauf aller Arbeitsschritte haben wir in der Datei `TIBLokSysMathForSKOS.grel` angelegt.
 Das Ergebnis in OpenRefine exportieren wir als tsv-Datei und müssen diese dann noch ein bisschen aufhübschen:
