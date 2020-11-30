@@ -32,6 +32,6 @@ Ist die Anfrage erfolgreich, erscheinen die Datensätze und unten auf der Seite 
 
 ![image2020-11-14_11-55-57](https://user-images.githubusercontent.com/16335927/99259749-bec87100-281a-11eb-8b87-bb7bc573100c.png)
 
-Vorherige Seite: [1. Vorbereiten der Klassifikation oder des Vokabulars für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Vorbereiten-der-Klassifikation-oder-des-Vokabulars-f%C3%BCr-annif)
+Vorherige Seite: [1. Vorbereiten der Klassifikation oder des Vokabulars für annif](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Vokabular-transformieren)
 
 Nächste Seite: [3. Daten Dump herunterladen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Daten-Dump-herunterladen)
