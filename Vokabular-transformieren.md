@@ -1,5 +1,5 @@
 In der [annif-Dokumentation](https://github.com/NatLibFi/Annif/wiki/Subject-vocabulary-formats) wird erläutert, wie die Daten aussehen müssen.
-annif benötigt eine Look-Up-Tabelle der Klassifikation oder des Vokabulars im TSV-Format.
+annif benötigt eine Look-Up-Tabelle im TSV-Format oder eine SKOS-Version der Klassifikation oder des Vokabulars.
 
 # Klassifikationen
 * [Basisklassifikation](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cberf%C3%BChrung-der-Basisklassifikation-in-eine-TSV-Lookup-Table)
