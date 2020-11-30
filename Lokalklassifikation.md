@@ -1,15 +1,15 @@
 Lokalklassifikationen oder -systematiken liegen in der Regel nicht in einer SKOS-Formalisierung vor. Da annif dies allerdings vorsieht, beschreiben wir hier zwei Lösungsansätze, eine Lokalklassifikation (oder sonstige unstrukturierte Klassifikationen) für annif aufzubereiten.
 
-# Ansatz 1: Erstellung von Fake URIs
+# Ansatz 1: Erstellung einer TSV-Datei
 Die Beispiellokalklassifikation für Mathematik an der TIB ist auf der [Homepage der TIB](https://www.tib.eu/systematik/systemstelle.php?st_id=18) einsehbar und liegt glücklicherweise auch als EXCEL-Datei `Mathe-Lokalsystematik__Stand 201910.xlsx` vor. Mit OpenRefine bereiten wir die Tabelle auf. Hierzu sollten beim Import nach OpenRefine folgende Parameter gesetzt werden:
 ![image]()
-Die Daten der Excel-Tabelle werden dann gemäß `TIBLokSysMath.grel` aufbereitet und am Ende als TSV-Datei `TIBLokSysMath.tsv` exportiert - damit wäre sie in annif verwendbar. 
+Die Daten der Excel-Tabelle werden dann gemäß `TIBLokSysMath.grel` aufbereitet. Da annif URIs erwartet, erstellen wir diese ebenfalls durch diesen Schritt. Diese sind dann aber natürlich nicht dereferenzierbar.  Zum Schluss exportieren wir das Ergebnis als TSV-Datei `TIBLokSysMath.tsv` - damit wäre sie in annif verwendbar. 
 
 ![image](https://user-images.githubusercontent.com/16335927/100464188-71c38500-30cd-11eb-9bbb-cd599b68c7bb.png)
 
 Diese Quick-and-Dirty-Methode hat zwei Nachteile:
-* Weitere semantische Informationen, wie z. B. Verweise gehen verloren.
-* Spätestens ab Maui funktionieren diese URIs nicht, weil Maui URLs zum "Nachschlagen" erwartet.
+* Weitere semantische Informationen, wie z. B. Verweise gehen hier verloren, denn annif erwartet in der TSV-Datei maximal die zwei Spalten, die hier erstellt werden. Hat die Klassifikation mehr zu verbieten, geht es hier leider verloren. Um das zu vermeiden, empfehlen wir Ansatz 2 (siehe unten).
+* Spätestens ab Maui funktionieren diese URIs nicht, weil Maui URLs zum "Nachschlagen" im Netz erwartet.
 
 # Ansatz 2: Skosifizieren der Klassifikation
 Wieder gehen wir von der Beispiellokalklassifikation für Mathematik an der TIB aus, die als EXCEL-Datei vorliegt.
