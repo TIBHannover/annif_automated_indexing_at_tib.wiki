@@ -8,7 +8,7 @@ Die Daten der Excel-Tabelle werden dann gemäß `TIBLokSysMath.grel` aufbereitet
 ![image](https://user-images.githubusercontent.com/16335927/100464188-71c38500-30cd-11eb-9bbb-cd599b68c7bb.png)
 
 Diese Quick-and-Dirty-Methode hat zwei Nachteile:
-* Weitere semantische Informationen, wie z. B. Verweise gehen hier verloren, denn annif erwartet in der TSV-Datei maximal die zwei Spalten, die hier erstellt werden. Hat die Klassifikation mehr zu verbieten, geht es hier leider verloren. Um das zu vermeiden, empfehlen wir Ansatz 2 (siehe unten).
+* Weitere semantische Informationen, wie z. B. Verweise gehen hier verloren, denn annif erwartet in der TSV-Datei maximal die zwei Spalten, die hier erstellt werden. Hat die Klassifikation mehr zu verbieten, geht es hier leider verloren. Um das zu vermeiden, empfehlen wir [Ansatz 2 (siehe unten)](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Lokalklassifikation#ansatz-2-skosifizieren-der-klassifikation).
 * Spätestens ab Maui funktionieren diese URIs nicht, weil Maui URLs zum "Nachschlagen" im Netz erwartet.
 
 # Ansatz 2: Skosifizieren der Klassifikation
