@@ -1,6 +1,6 @@
 # Kollektion
 * TIBKAT-Metadaten mit LinSearch-Stufe `mapping` und Dokumentsprache deutsch
-*  
+* 1.265.142 Metadatensätze
 
 # Format 
 FTX
