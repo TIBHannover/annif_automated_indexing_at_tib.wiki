@@ -1,12 +1,16 @@
 # Systematik
 LinSearch-Klassen, siehe `LinSearch.tsv`
 
+[Vgl. Aufbereitung der Systematik]()
+
 # Kollektion
 * TIBKAT-Metadaten mit LinSearch-Stufe `mapping` und Dokumentsprache deutsch
 * 1.265.142 Metadatensätze (auf Notebook heruntergedrosselt auf 500.000)
 
 # Format 
 FTX
+
+[Vgl. Aufbereitung der FTX-Daten]()
 
 # Lernverfahren
 [1. TF-IDF](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/TIBKAT-LinSearch-deutsch-mit-TF-IDF)
