@@ -1,3 +1,6 @@
+# Systematik
+LinSearch-Klassen, siehe `LinSearch.tsv`
+
 # Kollektion
 * TIBKAT-Metadaten mit LinSearch-Stufe `mapping` und Dokumentsprache deutsch
 * 1.265.142 Metadatensätze (auf Notebook heruntergedrosselt auf 500.000)
