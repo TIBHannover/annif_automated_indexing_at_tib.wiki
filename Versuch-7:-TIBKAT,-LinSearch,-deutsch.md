@@ -15,5 +15,5 @@ FTX
 # Lernverfahren
 [1. TF-IDF](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/TIBKAT-LinSearch-deutsch-mit-TF-IDF)
 
-[2. FastText]()
+[2. FastText](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/TIBKAT-LinSearch-deutsch-mit-FastText)
 
