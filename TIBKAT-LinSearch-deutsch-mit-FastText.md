@@ -1,4 +1,6 @@
-# Projektkonfiguration für TF-IDF
+# 1. Basisparameter
+
+## Projektkonfiguration für FastText
 
 Vgl. Projekt `TIBKAT_LinSearch_de_FT` in `projects.cfg`
 
@@ -17,11 +19,11 @@ chunksize=24
 vocab=LinSearch
 ```
 
-# Ablaufskript
+## Ablaufskript
 
 Vgl. `TIBKAT_LinSearch_de_FT.sh`
 
-# Evaluierung
+## Evaluierung
 
 
 ||
