@@ -1,7 +1,7 @@
 # Systematik
 LinSearch-Klassen, siehe `LinSearch.tsv`
 
-[Vgl. Aufbereitung der Systematik]()
+[Vgl. Aufbereitung der Systematik](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/LinSearch)
 
 # Kollektion
 * TIBKAT-Metadaten mit LinSearch-Stufe `mapping` und Dokumentsprache deutsch
