@@ -14,6 +14,8 @@ vocab=LinSearch
 
 # Ablaufskript
 
+Vgl. `TIBKAT_LinSearch_de_TFIDF.sh`
+
 # Evaluierung
 
 |||
