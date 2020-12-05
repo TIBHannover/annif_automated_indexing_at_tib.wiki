@@ -19,5 +19,5 @@ FTX
 
 [3. Omikuji-Parabel](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/TIBKAT-LinSearch-deutsch-mit-Omikuji-Parabel)
 
-[4. Omikuji-Bonsai]()
+[4. Omikuji-Bonsai](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/TIBKAT-LinSearch-deutsch-mit-Omikuji-Bonsai)
 
