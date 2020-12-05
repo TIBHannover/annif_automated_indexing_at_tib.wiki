@@ -4,7 +4,7 @@ annif benötigt eine Look-Up-Tabelle im TSV-Format oder eine SKOS-Version der Kl
 # Klassifikationen
 * [Basisklassifikation](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/%C3%9Cberf%C3%BChrung-der-Basisklassifikation-in-eine-TSV-Lookup-Table)
 * [Lokalklassifikation](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Lokalklassifikation)
-* [LinSearch]()
+* [LinSearch](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/LinSearch)
 
 # Vokabulare
 * [Sachschlagwörter der Gemeinsamen Normdatei](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Sachschlagw%C3%B6rter-der-Gemeinsamen-Normdatei)
