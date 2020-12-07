@@ -3,7 +3,15 @@
 Vgl. Projekt `TIBKAT_LinSearch_de_OB` in `projects.cfg`
 
 ```
-
+[TIBKAT_LinSearch_de_OB]
+name=TIBKAT_LinSearch_de_OB
+language=de
+backend=omikuji
+analyzer=snowball(german)
+vocab=LinSearch
+cluster_balanced=False
+cluster_k=100
+max_depth=3
 ```
 
 # Ablaufskript
