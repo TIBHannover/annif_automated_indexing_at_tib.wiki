@@ -21,3 +21,4 @@ FTX
 
 [4. Omikuji-Bonsai](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/TIBKAT-LinSearch-deutsch-mit-Omikuji-Bonsai)
 
+[5. VW-multi]()
