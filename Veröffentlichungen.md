@@ -1,0 +1,1 @@
+[03./04.12.2020 Erfahrungen und Perspektiven mit dem Toolkit Annif](https://wiki.dnb.de/display/FNMVE/Erfahrungen+und+Perspektiven+mit+dem+Toolkit+Annif): [Evaluierung von Annif in der TIB – ein Werkstattbericht ](https://doi.org/10.5281/zenodo.4304303)
