@@ -20,3 +20,4 @@ Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatische
    * [Versuch 6: TIBKAT, Lokalsystematik Mathematik, deutsch, Omikuji](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-6:-TIBKAT,-Lokalsystematik-Mathematik,-deutsch,-Omikuji)
    * [Versuch 7: TIBKAT, LinSearch, deutsch](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-7:-TIBKAT,-LinSearch,-deutsch)
 9. [Weitere Ideen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Weitere-Ideen)
+10. [Veröffentlichungen]()
