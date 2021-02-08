@@ -47,4 +47,6 @@ False negatives:                5370
 Documents evaluated:            50888
 
 
-Evaluation nach Klassen siehe `subject_results/TIBKAT_LinSearch_de_TFIDF.txt`
+Evaluation nach Klassen basierend auf `subject_results/TIBKAT_LinSearch_de_TFIDF.txt`:
+
+![Fachabhängiger F1-Score](https://user-images.githubusercontent.com/16335927/107232195-6b348080-6a21-11eb-9f8d-ba3ab22d19e4.png)
