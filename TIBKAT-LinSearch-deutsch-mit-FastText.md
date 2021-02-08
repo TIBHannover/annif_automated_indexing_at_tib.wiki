@@ -55,6 +55,10 @@ Documents evaluated:            50888
 
 Evaluation nach Klassen siehe `subject_results/TIBKAT_LinSearch_de_FT.txt`
 
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_de_FT.txt`
+
+![LinSearch_TF](https://user-images.githubusercontent.com/16335927/107234856-66250080-6a24-11eb-8bff-c020e62d64a9.png)
+
 # 2. Advanced Configuration: Limit=1000
 
 ## Projektkonfiguration für FastText
@@ -110,6 +114,6 @@ False negatives:                37
 Documents evaluated:            50888
 
 
-F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_de_FT.txt`
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_de_FT_1.txt`
 
-![LinSearch_TF](https://user-images.githubusercontent.com/16335927/107234856-66250080-6a24-11eb-8bff-c020e62d64a9.png)
+![LinSearch_TF_1](https://user-images.githubusercontent.com/16335927/107238012-a6d24900-6a27-11eb-8d3e-4298c4dff65e.png)
