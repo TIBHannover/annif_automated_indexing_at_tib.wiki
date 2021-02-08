@@ -110,6 +110,6 @@ False negatives:                37
 Documents evaluated:            50888
 
 
-Evaluation nach Fächern basierend auf `subject_results/TIBKAT_LinSearch_de_FT.txt`
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_de_FT.txt`
 
 ![LinSearch_TF](https://user-images.githubusercontent.com/16335927/107234856-66250080-6a24-11eb-8bff-c020e62d64a9.png)
