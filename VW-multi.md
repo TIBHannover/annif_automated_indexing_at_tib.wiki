@@ -48,7 +48,9 @@ False positives:                441680
 False negatives:                29
 Documents evaluated:            50888
 
-Evaluation nach Klassen siehe `subject_results/TIBKAT_LinSearch_de_vw-multi.txt`
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_de_vw-multi.txt`
+
+![LinSearch_vwmulti](https://user-images.githubusercontent.com/16335927/107238566-48f23100-6a28-11eb-9e4a-9597e1b084ce.png)
 
 # Konfiguration mit etc (default)
 ## Projektkonfiguration für vw-multi
@@ -103,4 +105,6 @@ False positives:                50827
 False negatives:                12917
 Documents evaluated:            50888
 
-Evaluation nach Klassen siehe `subject_results/TIBKAT_LinSearch_de_vw-multi_etc.txt`
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_de_vw-multi_etc.txt`
+
+![LinSearch_vwmulti_etc](https://user-images.githubusercontent.com/16335927/107238184-d719e780-6a27-11eb-9e93-14d53f3635d7.png)
