@@ -45,6 +45,6 @@ False positives:                441662
 False negatives:                11
 Documents evaluated:            50888
 
-Evaluation nach Fächern basierend auf `subject_results/TIBKAT_LinSearch_de_OP.txt`
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_de_OP.txt`
 
 ![LinSearch_OP](https://user-images.githubusercontent.com/16335927/107235539-0e3ac980-6a25-11eb-89d4-ec9d16a1811d.png)
