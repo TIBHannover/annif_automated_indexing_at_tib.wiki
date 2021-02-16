@@ -3,8 +3,8 @@
 Vgl. Projekt `TIBKAT_LinSearch_de_TFIDF` in `projects.cfg`
 
 ```
-[TIBKAT_LinSearch_de_TFIDF]
-name=TIBKAT_LinSearch_de_TFIDF
+[TIBKAT_LinSearch_Mapping_de_TFIDF]
+name=TIBKAT_LinSearch_de_Mapping_TFIDF
 language=de
 backend=tfidf
 analyzer=snowball(german)
@@ -14,7 +14,7 @@ vocab=LinSearch
 
 # Ablaufskript
 
-Vgl. `TIBKAT_LinSearch_de_TFIDF.sh`
+Vgl. `TIBKAT_LinSearch_Mapping_de_TFIDF.sh`
 
 # Evaluierung
 
