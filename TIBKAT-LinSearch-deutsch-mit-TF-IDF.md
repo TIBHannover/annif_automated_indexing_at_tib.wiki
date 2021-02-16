@@ -20,7 +20,6 @@ Vgl. `TIBKAT_LinSearch_Mapping_de_TFIDF.sh`
 
 
 ||
-|-|
 Precision (doc avg):            0.12155911020279832
 Recall (doc avg):               0.9166525834512392
 F1 score (doc avg):             0.21070601567378802
