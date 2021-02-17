@@ -11,6 +11,6 @@ Vgl. `annif_scripts/TIBKAT_LinSearch_Mapping_de_TFIDF.sh`
 
 Vgl. `results/eval_results/TIBKAT_LinSearch_Mapping_de_TFIDF.txt`
 
-Evaluation nach Klassen basierend auf `results/subject_results/TIBKAT_LinSearch_Mapping_de_TFIDF.txt`:
+Evaluation nach Klassen basierend auf `results/subject_results/TIBKAT_LinSearch_Mapping_de/TIBKAT_LinSearch_Mapping_de_TFIDF.txt`:
 
 ![Fachabhängiger F1-Score]()
