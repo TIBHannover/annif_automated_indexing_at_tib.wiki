@@ -32,4 +32,4 @@ Vgl. `results/eval_results/TIBKAT_LinSearch_Mapping_de_FT_Adv.txt`
 
 Evaluation nach Klassen basierend auf `results/subject_results/TIBKAT_LinSearch_Mapping_de/TIBKAT_LinSearch_Mapping_de_FT_Adv.txt`:
 
-![Fachabhängiger F1-Score](https://user-images.githubusercontent.com/16335927/108220260-d6273b00-7136-11eb-84da-ad31f5ae114f.png)
+![Fachabhängiger F1-Score](https://user-images.githubusercontent.com/16335927/108537687-33a9bc00-72de-11eb-8b08-981afe06cf0a.png)
