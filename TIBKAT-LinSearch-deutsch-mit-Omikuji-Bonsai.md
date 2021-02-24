@@ -1,4 +1,4 @@
-# Projektkonfiguration für Omikuji Parabel
+# Projektkonfiguration für Omikuji Bonsai
 
 Vgl. Projekt `TIBKAT_LinSearch_Mapping_de_OBonsai` in `annif_scripts/projects.cfg`
 
