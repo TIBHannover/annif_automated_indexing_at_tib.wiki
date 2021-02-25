@@ -19,5 +19,6 @@ Im Folgenden bereiten wir Daten für annif auf, verwenden annif zur automatische
    * [Versuch 5: FIDmove-Index (TIBKAT-Anteil), GND-Schlagwörter, deutsch, Maui](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-5:-FIDmove-Index-(TIBKAT-Anteil),-Basisklassifikation,-deutsch,-Maui)
    * [Versuch 6: TIBKAT, Lokalsystematik Mathematik, deutsch, Omikuji](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-6:-TIBKAT,-Lokalsystematik-Mathematik,-deutsch,-Omikuji)
    * [Versuch 7: TIBKAT, LinSearch, deutsch](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-7:-TIBKAT,-LinSearch,-deutsch)
+   * [Versuch 8: TIBKAT, Lokalsystematik Rechtswissenschaften, deutsch](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Versuch-8:-TIBKAT,-Lokalsystematik-Rechtswissenschaften,-deutsch)
 9. [Weitere Ideen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Weitere-Ideen)
 10. [Veröffentlichungen](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/Ver%C3%B6ffentlichungen)
