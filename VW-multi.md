@@ -9,7 +9,7 @@ Vgl. `annif_scripts/TIBKAT_LinSearch_de_vw-multi.sh`
 
 ## Evaluierung
 
-F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mapping_de_vw_multi.txt`
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mapping_de/TIBKAT_LinSearch_Mapping_de_vw_multi.txt`
 
 ![LinSearch_vwmulti]()
 
@@ -24,6 +24,6 @@ Vgl. `annif_scripts/TIBKAT_LinSearch_de_vw-multi.sh`
 
 ## Evaluierung
 
-F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mapping_de_vw_multi_ect.txt`
+F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mapping_de/TIBKAT_LinSearch_Mapping_de_vw_multi_ect.txt`
 
 ![LinSearch_vwmulti]()
