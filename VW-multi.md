@@ -26,4 +26,4 @@ Vgl. `annif_scripts/TIBKAT_LinSearch_de_vw-multi.sh`
 
 F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mapping_de/TIBKAT_LinSearch_Mapping_de_vw_multi_ect.txt`
 
-![LinSearch_vwmulti]()
+![LinSearch_vwmulti](https://user-images.githubusercontent.com/16335927/109217075-a1aa2380-77b5-11eb-9da6-8f6239b6377a.png)
