@@ -1,9 +1,5 @@
 # Under construction
 
-# Besonderheit
-
-Die Implementierung benötigt eine SKOS-Serialisierung als Vokabular-Input.
-
 # Projektkonfiguration für STWFSA
 
 Vgl. Projekt `TIBKAT_LinSearch_Mapping_de_stwfsa` in `annif_scripts/projects.cfg`
