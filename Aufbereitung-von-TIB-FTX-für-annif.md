@@ -29,6 +29,7 @@ split_dump_FTX.sh
 ## Technische Voraussetzungen
 * GNU/Linux: Konsole
 * [XMLStarlet](https://en.wikipedia.org/wiki/XMLStarlet)
+* xml-twig-tools
 
 ## To Do
 - [ ] Das Skript hat keine Abfangmöglichkeiten für fehlerhafte oder unvollständige Dateien.
