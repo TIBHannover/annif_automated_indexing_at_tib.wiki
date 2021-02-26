@@ -23,6 +23,6 @@ FTX
 
 [5. maui]()
 
-[6. STWFSA]()
+[6. STWFSA](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/TIBKAT-LinSearch-deutsch-mit-STWFSA)
 
 [7. VW-multi](https://github.com/runnwerth/annif_automated_indexing_at_tib/wiki/VW-multi)
