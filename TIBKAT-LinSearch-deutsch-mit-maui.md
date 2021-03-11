@@ -13,13 +13,18 @@ F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mappi
 ![LinSearch_de_maui]()
 
 # Beobachtung
-Das Einlesen des Vokabulars verlief nicht fehlerfrei. Folgende Fehlermeldung wurde angezeigt:
+Das Einlesen des Vokabulars verlief nicht fehlerfrei. Folgende Fehlermeldungen wurden angezeigt:
 
 `Start loading LinSearch classification`
+
 `updating existing vocabulary`
+
 `Traceback (most recent call last):`
+
   `File "/usr/local/lib/python3.7/shutil.py", line 566, in move`
+
     `os.rename(src, real_dst)`
+
 `OSError: [Errno 18] Invalid cross-device link: '/tmp/tmpsjvxq4cy' -> 'data/vocabs/LinSearch/subjects.ttl'`
 
 `During handling of the above exception, another exception occurred:`
@@ -65,3 +70,10 @@ Das Einlesen des Vokabulars verlief nicht fehlerfrei. Folgende Fehlermeldung wur
 `PermissionError: [Errno 1] Operation not permitted`
 
 `LinSearch classification loaded`
+
+Ein analoges Verhalten wird auf [dieser Seite](https://github.com/janeczku/calibre-web/issues/1349) beobachtet und gefixt.
+
+Offene Fragen dazu:
+
+* Was genau bedeutet der Fehler und wie kann man ihn beheben (auf unserer Seite oder auf annif-Seite)?
+* Die Turtle-Datei gibt das LinSearch-Vokabular nicht richtig wieder. Aber hat das letztliche Auswirkungen auf die Performanz?
