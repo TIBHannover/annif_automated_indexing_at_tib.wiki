@@ -10,7 +10,7 @@ Vgl. `annif_scripts/TIBKAT_LinSearch_de_maui.sh`
 
 F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mapping_de/TIBKAT_LinSearch_Mapping_de_maui.txt`
 
-![LinSearch_de_maui]()
+![LinSearch_de_maui](https://user-images.githubusercontent.com/16335927/110790327-352d2b00-8271-11eb-9da7-1f23fd8a9c6a.png)
 
 # Beobachtung
 Das Einlesen des Vokabulars verlief nicht fehlerfrei. Folgende Fehlermeldungen wurden angezeigt:
