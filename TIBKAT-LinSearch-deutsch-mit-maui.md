@@ -15,14 +15,14 @@ F1-Score einzelner Fächer basierend auf `subject_results/TIBKAT_LinSearch_Mappi
 # Beobachtung
 Das Einlesen des Vokabulars verlief nicht fehlerfrei. Folgende Fehlermeldung wurde angezeigt:
 
-Start loading LinSearch classification
-updating existing vocabulary
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.7/shutil.py", line 566, in move
-    os.rename(src, real_dst)
-OSError: [Errno 18] Invalid cross-device link: '/tmp/tmpsjvxq4cy' -> 'data/vocabs/LinSearch/subjects.ttl'
+`Start loading LinSearch classification`
+`updating existing vocabulary`
+`Traceback (most recent call last):`
+  `File "/usr/local/lib/python3.7/shutil.py", line 566, in move`
+    `os.rename(src, real_dst)`
+`OSError: [Errno 18] Invalid cross-device link: '/tmp/tmpsjvxq4cy' -> 'data/vocabs/LinSearch/subjects.ttl'`
 
-During handling of the above exception, another exception occurred:
+`During handling of the above exception, another exception occurred:`
 
 `Traceback (most recent call last):`
 
